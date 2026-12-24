@@ -1,0 +1,15 @@
+#Dependencies
+node_modules/
+
+# Environment variables
+.env
+server/.env
+client/.env
+
+
+# Uploaded resumes (will be used in Phase 3)
+server/uploads/
+
+# Build & logs
+dist/
+*.log
